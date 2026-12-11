@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Smart Expense Manager with Voice Enabled",
+  "short_name": "Smart Expense",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf2ff",
+  "theme_color": "#172554",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "orientation": "portrait",
+  "description": "Voice-enabled personal budget, spending and savings ledger"
+}
